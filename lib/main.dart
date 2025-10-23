@@ -1,5 +1,9 @@
+import 'package:constrains_example/alert.dart';
 import 'package:constrains_example/input.dart';
+import 'package:constrains_example/input1.dart';
 import 'package:constrains_example/newpage.dart';
+import 'package:constrains_example/popup.dart';
+import 'package:constrains_example/simple.dart';
 import 'package:constrains_example/tab.dart';
 import 'package:flutter/material.dart';
 
@@ -14,7 +18,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: InputBoxExample(),
+      home:   SimpleDialogExample(),
       debugShowCheckedModeBanner: false,
     );
   }

@@ -1,7 +1,12 @@
 import 'package:constrains_example/alert.dart';
+import 'package:constrains_example/carousel_slider_example.dart';
+import 'package:constrains_example/checkedbox.dart';
+import 'package:constrains_example/drawer.dart';
 import 'package:constrains_example/input.dart';
 import 'package:constrains_example/input1.dart';
+import 'package:constrains_example/multiplecheckbox.dart';
 import 'package:constrains_example/newpage.dart';
+import 'package:constrains_example/optionbutton.dart';
 import 'package:constrains_example/popup.dart';
 import 'package:constrains_example/simple.dart';
 import 'package:constrains_example/tab.dart';
@@ -18,7 +23,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home:   SimpleDialogExample(),
+      home:  carouselSliderExample(),
       debugShowCheckedModeBanner: false,
     );
   }
